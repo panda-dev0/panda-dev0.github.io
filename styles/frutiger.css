@@ -44,6 +44,7 @@ body,html,head {
 }
 #header-link {
     height: 64px;
+    margin-right: 5px
 }
 #footer-container {
     position: relative;
@@ -64,10 +65,10 @@ body,html,head {
 #navbar-container {
 background: linear-gradient(
   to bottom,
-  #8ab8c182 0%,
-  #4a919f7a 50%,
-  #16677776 50%,
-  #55a2aa7c 100%
+  #bb8ac1 0%,
+  #984a9f 50%,
+  #671677 50%,
+  #9255aa 100%
 );
     width: 100%;
     border-radius: 16px 16px 0 0;
